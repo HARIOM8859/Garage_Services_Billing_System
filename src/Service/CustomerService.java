@@ -1,7 +1,7 @@
 package Service;
 
 import Entity.Customer;
-import com.mysql.cj.protocol.Resultset;
+import java.sql.ResultSet;
 import config.dbconfig;
 
 import java.sql.*;
@@ -9,7 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CustomerService {
-    public void addcustomer(Customer customer) throws SQLException {
+    public static void addcustomer(Customer customer) throws SQLException {
         Connection conn =dbconfig.getConnection();
         PreparedStatement ps =
                 conn.prepareStatement("INSERT INTO customers (name, phone) VALUES (?,?)");

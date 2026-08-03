@@ -6,7 +6,7 @@ public class Invoice {
     private int vehicle_id;
     private int services_id;
 
-    public Invoice(int id, int customer_id, int vehicle_id, int services_id, int dateofinvoice) {
+    public Invoice(int id, int customer_id, int vehicle_id, int services_id) {
         this.id = id;
         this.customer_id = customer_id;
         this.vehicle_id = vehicle_id;
